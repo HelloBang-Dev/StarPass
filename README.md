@@ -1,3 +1,6 @@
+README.md
+Assets/
+  Applogo/black.png
 # StarPass · 星汇交接
 
 > 面向班级电教委员的班班通设备交接辅助工具，.NET 8（WPF）Windows 桌面应用，内置鸿蒙风格「星河汇聚」启动动画与分步引导向导。
