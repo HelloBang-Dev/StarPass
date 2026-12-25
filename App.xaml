@@ -1,0 +1,9 @@
+<Application x:Class="StarPass.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <FontFamily x:Key="HarmonyFont">pack://application:,,,/Assets/Fonts/HarmonyOS_Sans_SC_Regular.ttf#HarmonyOS Sans SC</FontFamily>
+        <DropShadowEffect x:Key="TextShadow" Color="#204080" BlurRadius="8" ShadowDepth="2" Opacity="0.5"/>
+    </Application.Resources>
+</Application>
